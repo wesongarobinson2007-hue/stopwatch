@@ -1,0 +1,105 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  color: #fff;
+}
+
+.container {
+  width: 90%;
+  max-width: 450px;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.time-display {
+  font-size: 2.5rem;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 16px;
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(10px);
+  letter-spacing: 2px;
+}
+
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+button {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.start {
+  background: #00c853;
+  color: #fff;
+}
+
+.pause {
+  background: #ff3d00;
+  color: #fff;
+}
+
+#lapBtn {
+  background: #ffd600;
+  color: #000;
+}
+
+#resetBtn {
+  background: #d50000;
+  color: #fff;
+}
+
+button:hover:not(:disabled) {
+  transform: scale(1.05);
+}
+
+.laps {
+  margin-top: 20px;
+  text-align: left;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.laps h2 {
+  margin-bottom: 10px;
+}
+
+#lapList li {
+  padding: 8px;
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .time-display {
+    font-size: 2rem;
+  }
+}
